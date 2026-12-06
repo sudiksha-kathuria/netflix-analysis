@@ -19,7 +19,7 @@ A data-driven exploration of Netflix's content library using Python, Pandas, Num
 - [ ] Director and cast insights
 - [ ] Country and genre relationship
 
-## Key Findings
+## Key Findings (As of now)
 - US dominates with 3690 titles, India 1046, UK 806
 - TV-MA most common rating
 - International Movies and Dramas most represented genres
